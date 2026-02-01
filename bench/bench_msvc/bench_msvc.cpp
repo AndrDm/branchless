@@ -43,7 +43,7 @@ static inline unsigned long long rdtsc() {
 int main() {
     const int SIZE = 4;
     const int ARRAY_SIZE = 1024 * 1024 * SIZE / sizeof(int); // SIZE MB / 4 = 1024K ints for 4 MB
-    const int REPS = 256;
+    const int REPS = 1024;
 
     // 4096-byte aligned allocation
     int* data = (int*)_aligned_malloc(ARRAY_SIZE * sizeof(int), 4096);
