@@ -1,0 +1,16 @@
+# .cargo/config.toml
+[build]
+rustflags = [
+    "-C", "target-cpu=native",           # Native CPU optimizations
+    "-C", "target-feature=+avx2,+sse4.2,+popcnt",
+    "-C", "opt-level=3",
+    "-C", "lto=fat",
+    "-C", "codegen-units=1",
+    "-C", "inline-threshold=2000",       # Aggressive inlining
+]
+
+[target.x86_64-pc-windows-msvc]
+rustflags = [
+    "-C", "target-feature=+avx2,+sse4.2,+popcnt,+fma",
+    "-C", "target-cpu=native"
+]

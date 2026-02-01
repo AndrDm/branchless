@@ -15,3 +15,18 @@ target/
 #  and can be added to the global gitignore or merged into this file.  For a more nuclear
 #  option (not recommended) you can uncomment the following to ignore the entire idea folder.
 #.idea/
+*.tlog
+*.txt
+*.obj
+*.log
+*.ipdb
+*.iobj
+*.ipch
+*.db
+*.json
+*.vsidx
+*.recipe
+/msvc/.vs/msvc_dll.slnx/v17
+/msvc/.vs/msvc_dll.slnx/v18
+/bench/bench_msvc/.vs/bench_msvc.slnx/v18
+/intel/.vs/intel_dll.slnx/v18

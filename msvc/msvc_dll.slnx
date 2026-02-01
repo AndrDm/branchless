@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="msvc_dll.vcxproj" Id="d7f498ce-7ea2-4b1a-93c0-34e47f6b230b" />
+</Solution>

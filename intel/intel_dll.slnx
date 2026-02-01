@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="intel_dll.vcxproj" Id="cd0683f4-ae2c-447b-ac43-32d47b97773c" />
+</Solution>

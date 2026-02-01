@@ -1,0 +1,17 @@
+[package]
+name = "rust_dll"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+name = "rustdll"
+crate-type = ["cdylib"]
+
+[profile.release]
+opt-level = 3                    # Maximum optimization
+lto = "fat"                      # Full link-time optimization
+codegen-units = 1                # Single codegen unit for better opts
+panic = "abort"                  # Smaller/faster binaries
+strip = "symbols"                # Strip debug symbols
+
+# .cargo/config.toml (create in project root)
